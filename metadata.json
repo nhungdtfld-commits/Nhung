@@ -1,0 +1,6 @@
+{
+  "name": "ENGLISH 7 – FINAL EXAM MASTER",
+  "description": "LEARN SMART – PRACTICE MORE – ACHIEVE YOUR GOAL. Hệ thống ôn thi tiếng Anh lớp 7 Global Success (Unit 4, 5, 6) tích hợp AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
